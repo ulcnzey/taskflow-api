@@ -67,16 +67,16 @@ Projenin amacını, senaryosunu ve sistem özetini içeren detaylı dokümana [P
 ## Postman Test Ekran Görüntüleri
 
 ### 1. Tüm Görevleri Listeleme (`GET /tasks`)
-[screenshots/1-get-all.png]
+<img width="1066" height="874" alt="image" src="https://github.com/user-attachments/assets/9c842cb7-1322-4f5a-aaf4-aae1eef84c62" />
 
 ### 2. Tek Görev Detayı (`GET /tasks/1`)
-[screenshots/2-get-by-id.png]
+<img width="1059" height="613" alt="image" src="https://github.com/user-attachments/assets/18b8a3d5-4911-4898-ba9c-e380094ad42d" />
 
 ### 3. Yeni Görev Oluşturma (`POST /tasks`)
-[screenshots/3-post-create.png]
+<img width="1078" height="862" alt="image" src="https://github.com/user-attachments/assets/a37e737f-14ec-4d0c-b3aa-065e6b6b8e37" />
 
 ### 4. Görev Güncelleme (`PUT /tasks/1`)
-[screenshots/4-put-update.png]
+<img width="1060" height="853" alt="image" src="https://github.com/user-attachments/assets/67a92c71-f787-4ba0-80aa-7a92ccd5d61a" />
 
 ### 5. Görev Silme (`DELETE /tasks/2`)
-[screenshots/5-delete.png]
+<img width="1063" height="432" alt="image" src="https://github.com/user-attachments/assets/a6f08e00-95a2-4a46-9686-7bd53ad73c2b" />
