@@ -1,20 +1,20 @@
 [
   {
     "id": 1,
-    "title": "Veritabanı tasarımını tamamla",
-    "description": "Görev ve kullanıcı tablolarının şemasını çıkar",
-    "status": "in-progress",
-    "priority": "high",
-    "assignee": "Musa",
+    "title": "Postman testlerini tamamla",
+    "description": "5 CRUD ucu için ekran görüntüsü al",
+    "status": "completed",
+    "priority": "low",
+    "assignee": "Zeynep",
     "createdAt": "2026-12-12T10:00:00.000Z"
   },
   {
-    "id": 2,
-    "title": "Ana sayfa arayüzünü güncelle",
-    "description": "Mobil uyumluluk düzeltmelerini yap",
+    "id": 3,
+    "title": "Postman testlerini tamamla",
+    "description": "5 CRUD ucu için ekran görüntüsü al",
     "status": "pending",
-    "priority": "medium",
-    "assignee": "Ayşe",
-    "createdAt": "2026-12-12T11:30:00.000Z"
+    "priority": "high",
+    "assignee": "Zeynep",
+    "createdAt": "2026-12-12T12:15:18.458Z"
   }
 ]
