@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Veritabanı tasarımını tamamla",
+    "description": "Görev ve kullanıcı tablolarının şemasını çıkar",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "Musa",
+    "createdAt": "2026-12-12T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Ana sayfa arayüzünü güncelle",
+    "description": "Mobil uyumluluk düzeltmelerini yap",
+    "status": "pending",
+    "priority": "medium",
+    "assignee": "Ayşe",
+    "createdAt": "2026-12-12T11:30:00.000Z"
+  }
+]
